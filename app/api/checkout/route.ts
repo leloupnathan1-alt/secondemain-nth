@@ -44,7 +44,7 @@ export async function POST(req: Request) {
           price_data: {
             currency: "eur",
             unit_amount: f.prix,
-            product_data: { name: `Seconde Main — ${f.nom}` },
+            product_data: { name: `Vilpz — ${f.nom}` },
             ...(f.recurrent ? { recurring: { interval: "month" } } : {}),
           },
         },

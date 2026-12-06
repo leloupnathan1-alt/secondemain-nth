@@ -1,4 +1,4 @@
--- Seconde Main : schéma minimal (à coller dans Supabase > SQL Editor > Run)
+-- Vilpz : schéma minimal (à coller dans Supabase > SQL Editor > Run)
 
 create table if not exists annonces (
   id uuid primary key default gen_random_uuid(),

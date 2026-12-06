@@ -161,7 +161,7 @@ export default function Offre() {
           <p className="leading-relaxed">Une seule vente rembourse largement ton mois.</p>
         )}
         <p className="mt-2 leading-relaxed text-encre/70">
-          Seconde Main, c&apos;est <strong className="text-encre">{f.prixAffiche}</strong>
+          Vilpz, c&apos;est <strong className="text-encre">{f.prixAffiche}</strong>
           {f.parJour ? <> (soit {f.parJour})</> : null}. Publié sur 3 sites au lieu d&apos;un, ton objet est vu par
           bien plus d&apos;acheteurs.
         </p>
@@ -205,7 +205,7 @@ export default function Offre() {
       <section className="mt-8 rounded-2xl bg-doux p-5">
         <h2 className="font-bold">Satisfait ou remboursé, {GARANTIE_JOURS} jours</h2>
         <p className="mt-2 text-sm leading-relaxed">
-          Si Seconde Main ne te convient pas, écris à <strong>{EMAIL_CONTACT}</strong> dans les {GARANTIE_JOURS}{" "}
+          Si Vilpz ne te convient pas, écris à <strong>{EMAIL_CONTACT}</strong> dans les {GARANTIE_JOURS}{" "}
           jours qui suivent ton paiement. Pas de justification à donner : tu es remboursé sur ta carte sous 5 jours
           ouvrés.
         </p>

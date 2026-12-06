@@ -167,7 +167,7 @@ function Resultat({
           <p className="mt-1 text-sm leading-snug text-encre/70">pour tout publier sur 3 sites</p>
         </div>
         <div className="rounded-2xl bg-accent p-4 text-encre">
-          <p className="text-sm text-encre/70">Avec Seconde Main</p>
+          <p className="text-sm text-encre/70">Avec Vilpz</p>
           <p className="mt-1 font-titre text-3xl font-extrabold tracking-tight">{heures(tempsAvecNous)}</p>
           <p className="mt-1 text-sm leading-snug text-encre/70">pour les mêmes annonces</p>
         </div>
@@ -182,7 +182,7 @@ function Resultat({
       </ul>
 
       <p className="mt-6 text-xs leading-relaxed text-encre/50">
-        Estimation : {PRIX_MOYEN} € par objet en moyenne et 3 minutes par objet avec Seconde Main. Tes chiffres réels
+        Estimation : {PRIX_MOYEN} € par objet en moyenne et 3 minutes par objet avec Vilpz. Tes chiffres réels
         dépendent de tes objets.
       </p>
 

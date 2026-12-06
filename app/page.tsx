@@ -18,7 +18,7 @@ const benefices = [
 export default function Accueil() {
   return (
     <main className="mx-auto max-w-md px-6 pb-36 pt-8 md:max-w-xl">
-      <p className="font-titre text-xl font-extrabold tracking-tight text-encre">Seconde Main<span className="text-accent">.</span></p>
+      <p className="font-titre text-xl font-extrabold tracking-tight text-encre">Vilpz<span className="text-accent">.</span></p>
 
       <h1 className="mt-10 font-titre text-[2.5rem] font-extrabold tracking-tight leading-[1.1] text-encre">
         Une photo.
